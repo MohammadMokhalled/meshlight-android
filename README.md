@@ -4,6 +4,15 @@
 
 A local Bluetooth Mesh controller for the [MeshLight firmware](https://github.com/MohammadMokhalled/meshlight) (see [firmware compatibility](#firmware-compatibility)). The app uses Kotlin, Jetpack Compose Material 3, Navigation 3, Hilt, Room, DataStore, and the unmodified Nordic Android Mesh library.
 
+<p align="center">
+  <img src="docs/images/screenshots/lights.png" alt="Light list showing four lights with power and brightness" width="200">
+  <img src="docs/images/screenshots/light-controls.png" alt="Light screen with power, brightness, and color controls" width="200">
+  <img src="docs/images/screenshots/led-editor.png" alt="LED editor showing a 17-LED strip as a grid" width="200">
+  <img src="docs/images/screenshots/groups.png" alt="Groups screen listing rooms" width="200">
+</p>
+
+*Screenshots from the demo home: the light list, whole-light controls, the per-LED editor, and rooms.*
+
 ## Use the app
 
 1. Create a home, or choose **Explore a demo home** to try virtual lights. Demo mode is explicit and never sends Bluetooth commands.
